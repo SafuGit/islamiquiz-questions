@@ -1,0 +1,12 @@
+{
+  "css": [
+    "https://fonts.googleapis.com/icon?family=Material+Icons",
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap",
+    "./style.css"
+  ],
+  "js": [
+    "./scripts/components.js",
+    "./scripts/sidebar.js",
+    "./scripts/router.js"
+  ]
+}
